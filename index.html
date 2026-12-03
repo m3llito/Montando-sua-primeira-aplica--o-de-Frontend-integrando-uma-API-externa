@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Endereço - ViaCEP</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="cartao-formulario">
+        <h2>Cadastro de Endereço</h2>
+
+        <p class="instrucao">
+            Informe seu CEP para consultar o endereço.
+        </p>
+
+        <form id="formulario-endereco">
+
+            <label for="campo-cep">CEP</label>
+            <div class="linha-busca">
+                <input type="text" id="campo-cep"
+                    placeholder="00000-000" maxlength="9"
+                    inputmode="numeric" required>
+
+                <button type="submit" id="botao-buscar" formnovalidate>
+                    Buscar
+                </button>
+            </div>
+
+            <span id="mensagem-status" class="mensagem"></span>
+
+            <label for="campo-logradouro">Rua / Logradouro</label>
+            <input type="text" id="campo-logradouro" readonly>
+
+            <label for="campo-bairro">Bairro</label>
+            <input type="text" id="campo-bairro" readonly>
+
+            <div class="linha-dupla">
+                <div>
+                    <label for="campo-cidade">Cidade</label>
+                    <input type="text" id="campo-cidade" readonly>
+                </div>
+
+                <div>
+                    <label for="campo-estado">Estado (UF)</label>
+                    <input type="text" id="campo-estado" readonly>
+                </div>
+            </div>
+
+            <div class="linha-dupla">
+                <div>
+                    <label for="campo-numero">Número</label>
+                    <input type="text" id="campo-numero" required>
+                </div>
+
+                <div>
+                    <label for="campo-complemento">Complemento</label>
+                    <input type="text" id="campo-complemento">
+                </div>
+            </div>
+
+            <button type="button" id="botao-concluir" class="botao-sucesso">
+                Concluir Cadastro
+            </button>
+
+        </form>
+    </main>
+
+</body>
+</html>

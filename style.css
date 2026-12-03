@@ -1,0 +1,124 @@
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.cartao-formulario {
+    background-color: white;
+    width: 100%;
+    max-width: 460px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.instrucao {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    color: #334155;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+input[readonly] {
+    background-color: #f8fafc;
+    color: #475569;
+    cursor: not-allowed;
+}
+
+.linha-busca {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.linha-dupla {
+    display: flex;
+    gap: 10px;
+}
+
+.linha-dupla > div {
+    flex: 1;
+    min-width: 0;
+}
+
+button {
+    border: none;
+    border-radius: 6px;
+    padding: 10px 16px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#botao-buscar {
+    background-color: #2563eb;
+}
+
+.botao-sucesso {
+    width: 100%;
+    background-color: #16a34a;
+}
+
+button:hover {
+    filter: brightness(0.9);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.mensagem {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.mensagem.erro {
+    color: #dc2626;
+}
+
+.mensagem.carregando {
+    color: #2563eb;
+}
+
+.mensagem.sucesso {
+    color: #16a34a;
+}
